@@ -74,7 +74,7 @@ export function Footer() {
                 placeholder="Enter your email" 
                 className="bg-white/10 border-white/20 text-white placeholder:text-gray-400 focus-visible:ring-accent"
               />
-              <Button type="submit" className="bg-accent hover:bg-accent/90 text-white w-full rounded-md font-semibold font-sans">
+              <Button type="submit" size="default" className="bg-accent hover:bg-accent/90 text-white w-full rounded-md font-semibold font-sans">
                 Subscribe
               </Button>
             </form>

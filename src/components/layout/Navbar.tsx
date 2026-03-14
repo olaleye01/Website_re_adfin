@@ -50,8 +50,8 @@ export function Navbar() {
         {/* Action Button & Mobile Toggle */}
         <div className="flex items-center gap-4">
           <div className="hidden lg:block">
-            <Link href="/contact">
-              <Button className="bg-accent text-white hover:bg-accent/90 rounded-full px-6 font-semibold">
+                      <Link href="/contact">
+              <Button size="default" className="bg-accent text-white hover:bg-accent/90 rounded-full px-6 font-semibold">
                 Contact Us
               </Button>
             </Link>

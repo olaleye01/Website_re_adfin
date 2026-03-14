@@ -39,11 +39,11 @@ export default function EstateDetailPage({ params }: { params: { slug: string } 
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 text-white" />
         
         <div className="absolute bottom-0 left-0 right-0 p-6 lg:p-12 container mx-auto flex flex-col md:flex-row justify-between items-end gap-6">
-          <div>
-            <div className="inline-flex bg-accent px-4 py-1.5 rounded-full text-sm font-bold mb-4">
+          <div className="z-10 relative">
+            <div className="inline-flex bg-accent text-white px-4 py-1.5 rounded-full text-sm font-bold mb-4 shadow-sm">
               {estate.status}
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-2">{estate.name}</h1>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-2 drop-shadow-md">{estate.name}</h1>
             <div className="flex items-center text-gray-300 text-lg font-medium">
               <MapPin className="mr-2" size={20} />
               {estate.location}

@@ -1,4 +1,4 @@
-import { Building2, Target, Eye, Users, ShieldCheck } from "lucide-react";
+import { Building2, Target, Eye, Users, ShieldCheck, User } from "lucide-react";
 import Image from "next/image";
 
 export default function AboutPage() {
@@ -6,17 +6,17 @@ export default function AboutPage() {
     {
       name: "Adedayo A. Anifowose",
       role: "Co-Founder",
-      image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=256&q=80",
+      image: "/cofounder_profile.jpeg",
     },
     {
       name: "Chukwudi Nnamdi",
       role: "Legal & Admin Manager",
-      image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=256&q=80",
+      image: null,
     },
     {
       name: "Aisha Bello",
       role: "Head of Sales",
-      image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=256&q=80",
+      image: null,
     }
   ];
 
@@ -112,13 +112,17 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
             {team.map((member, i) => (
               <div key={i} className="group">
-                <div className="overflow-hidden rounded-2xl mb-6 bg-muted h-80 relative">
-                  <Image 
-                    src={member.image} 
-                    alt={member.name}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
+                <div className="overflow-hidden rounded-2xl mb-6 bg-secondary h-80 relative flex items-center justify-center">
+                  {member.image ? (
+                    <Image 
+                      src={member.image} 
+                      alt={member.name}
+                      fill
+                      className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    />
+                  ) : (
+                    <User size={64} className="text-muted-foreground/30" />
+                  )}
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
                 <h3 className="text-2xl font-bold text-primary">{member.name}</h3>
